@@ -1,0 +1,238 @@
+/* ============================================================
+   DESIGN SYSTEM — Advogas&Cia
+   Tokens extraídos diretamente de Home-print.html (aprovado)
+   ============================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,500&family=Inter:wght@300;400;500;600&display=swap');
+
+/* ------------------------------------------------------------
+   TOKENS
+   ------------------------------------------------------------ */
+:root {
+  --ink:            #2C2118;
+  --gold:           #B8923A;
+  --gold-soft:      #D4B468;
+  --gold-hover:     #a37f2c;
+  --cream:          #F5F0E8;
+  --cream-deep:     #ECE3D3;
+  --white:          #FFFFFF;
+  --muted:          #6B5B45;
+  --line:           rgba(44, 33, 24, 0.14);
+  --line-strong:    rgba(44, 33, 24, 0.22);
+  --whatsapp:       #25D366;
+  --whatsapp-deep:  #128C7E;
+
+  --font-heading:   'Playfair Display', 'Times New Roman', serif;
+  --font-body:      'Inter', system-ui, -apple-system, sans-serif;
+
+  --wrap-max:       1280px;
+  --wrap-pad:       56px;
+  --nav-height:     84px;
+  --section-py:     120px;
+  --section-tight:  96px;
+}
+
+/* ------------------------------------------------------------
+   RESET
+   ------------------------------------------------------------ */
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+
+body {
+  font-family: var(--font-body);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.7;
+  color: var(--ink);
+  background: var(--white);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  overflow-x: hidden;
+}
+
+img, svg { display: block; max-width: 100%; }
+a { color: inherit; text-decoration: none; }
+button { font-family: inherit; cursor: pointer; border: none; background: none; }
+ul, ol { list-style: none; margin: 0; padding: 0; }
+
+/* ------------------------------------------------------------
+   TIPOGRAFIA GLOBAL
+   ------------------------------------------------------------ */
+.serif {
+  font-family: var(--font-heading);
+  font-weight: 500;
+  letter-spacing: -0.005em;
+  line-height: 1.12;
+}
+
+/* Eyebrow: traço + texto uppercase */
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  font-family: var(--font-body);
+  font-weight: 500;
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+.eyebrow--ink   { color: var(--ink); }
+.eyebrow--cream { color: var(--cream); }
+
+.dash {
+  display: inline-block;
+  width: 28px;
+  height: 1px;
+  background: currentColor;
+  margin-right: 14px;
+  flex-shrink: 0;
+}
+
+/* ------------------------------------------------------------
+   LAYOUT
+   ------------------------------------------------------------ */
+.wrap {
+  max-width: var(--wrap-max);
+  margin: 0 auto;
+  padding: 0 var(--wrap-pad);
+}
+
+.section        { padding: var(--section-py) 0; }
+.section--tight { padding: var(--section-tight) 0; }
+.section--cream { background: var(--cream); }
+
+/* Section header: eyebrow + H2 à esquerda, lede à direita */
+.section-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 48px;
+  margin-bottom: 64px;
+}
+.section-head .title-block { max-width: 620px; }
+.section-head h2 {
+  margin: 16px 0 0;
+  font-size: 52px;
+  font-family: var(--font-heading);
+  font-weight: 500;
+  letter-spacing: -0.005em;
+  line-height: 1.12;
+}
+.section-head .lede {
+  color: var(--muted);
+  max-width: 420px;
+  font-size: 15px;
+  margin: 0;
+  line-height: 1.7;
+  flex-shrink: 0;
+}
+
+/* ------------------------------------------------------------
+   BOTÕES — border-radius: 0 (conforme design)
+   ------------------------------------------------------------ */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  height: 52px;
+  padding: 0 26px;
+  font-family: var(--font-body);
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  border: 1px solid transparent;
+  border-radius: 0;
+  transition: background .2s ease, color .2s ease, border-color .2s ease;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.btn--gold         { background: var(--gold);      color: var(--ink);   border-color: var(--gold); }
+.btn--gold:hover   { background: var(--gold-hover); border-color: var(--gold-hover); }
+
+.btn--outline      { background: transparent; color: var(--ink);  border-color: var(--ink); }
+.btn--outline:hover{ background: var(--ink); color: var(--cream); }
+
+.btn--outline-cream      { background: transparent; color: var(--cream); border-color: var(--cream); }
+.btn--outline-cream:hover{ background: var(--cream); color: var(--ink); }
+
+.btn--whatsapp      { background: var(--whatsapp); color: #073d2a; border-color: var(--whatsapp); }
+.btn--whatsapp:hover{ background: var(--whatsapp-deep); color: var(--cream); border-color: var(--whatsapp-deep); }
+
+.btn--sm { height: 44px; padding: 0 20px; font-size: 13px; }
+
+/* ------------------------------------------------------------
+   PILLS — quadradas, sem border-radius
+   ------------------------------------------------------------ */
+.pill {
+  display: inline-block;
+  padding: 5px 11px;
+  border: 1px solid var(--line-strong);
+  font-size: 11px;
+  color: var(--ink);
+  letter-spacing: 0.04em;
+  border-radius: 0;
+}
+.pill--gold { border-color: var(--gold); color: var(--gold); }
+
+/* ------------------------------------------------------------
+   IMAGE PLACEHOLDER (diagonal stripe pattern)
+   ------------------------------------------------------------ */
+.ph {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background:
+    repeating-linear-gradient(135deg,
+      rgba(44,33,24,0.05) 0,
+      rgba(44,33,24,0.05) 8px,
+      rgba(44,33,24,0.09) 8px,
+      rgba(44,33,24,0.09) 16px);
+}
+
+.ph__label {
+  position: absolute;
+  inset: 50% 0 auto 0;
+  transform: translateY(-50%);
+  text-align: center;
+  font-family: ui-monospace, 'SF Mono', Menlo, monospace;
+  font-size: 11px;
+  color: var(--ink);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  opacity: 0.55;
+}
+
+.ph__label span {
+  display: inline-block;
+  background: rgba(245, 240, 232, 0.85);
+  padding: 6px 12px;
+  border: 1px solid var(--line);
+}
+
+/* ------------------------------------------------------------
+   ACESSIBILIDADE
+   ------------------------------------------------------------ */
+.sr-only {
+  position: absolute; width: 1px; height: 1px;
+  padding: 0; margin: -1px; overflow: hidden;
+  clip: rect(0,0,0,0); white-space: nowrap; border-width: 0;
+}
+
+/* ------------------------------------------------------------
+   RESPONSIVO GLOBAL
+   ------------------------------------------------------------ */
+@media (max-width: 1100px) {
+  :root { --wrap-pad: 40px; --section-py: 96px; }
+}
+
+@media (max-width: 880px) {
+  :root { --wrap-pad: 24px; --section-py: 72px; --section-tight: 64px; }
+  .section-head { flex-direction: column; align-items: flex-start; gap: 16px; }
+  .section-head h2 { font-size: 36px; }
+}
+
+@media (max-width: 480px) {
+  :root { --wrap-pad: 20px; --section-py: 60px; }
+}

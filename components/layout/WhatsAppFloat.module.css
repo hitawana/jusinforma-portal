@@ -1,0 +1,50 @@
+.float {
+  position: fixed;
+  right: 28px;
+  bottom: 28px;
+  z-index: 50;
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  background: var(--whatsapp);
+  color: #073d2a;
+  padding: 14px 20px 14px 16px;
+  border-radius: 999px;
+  box-shadow: 0 8px 24px rgba(7, 61, 42, 0.18);
+  font-family: var(--font-body);
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  transition: transform .2s ease, background .2s ease;
+  white-space: nowrap;
+}
+
+.float:hover {
+  background: var(--whatsapp-deep);
+  color: var(--cream);
+  transform: translateY(-2px);
+}
+
+.ic {
+  width: 28px;
+  height: 28px;
+  background: #fff;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--whatsapp);
+  flex-shrink: 0;
+}
+
+@media (max-width: 640px) {
+  .float {
+    right: 16px;
+    bottom: 16px;
+    padding: 12px 16px 12px 12px;
+    font-size: 0; /* esconde texto no mobile, mantém ícone */
+    gap: 0;
+    padding: 14px;
+  }
+  .ic { margin: 0; }
+}

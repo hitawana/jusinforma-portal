@@ -1,0 +1,160 @@
+.footer {
+  background: var(--ink);
+  color: var(--cream);
+}
+
+.top {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr 1fr 1fr;
+  gap: 48px;
+  padding-block: 64px;
+}
+
+/* Brand */
+.brand {}
+
+.logo {
+  display: inline-block;
+  font-family: var(--font-heading);
+  font-size: 20px;
+  font-weight: 500;
+  color: var(--cream);
+  text-decoration: none;
+  margin-bottom: 14px;
+  letter-spacing: -0.01em;
+}
+
+.amp {
+  font-style: italic;
+  color: var(--gold);
+}
+
+.tagline {
+  font-size: 13px;
+  line-height: 1.7;
+  color: rgba(245, 240, 232, 0.55);
+  margin: 0 0 10px;
+  max-width: 280px;
+}
+
+.oab {
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin: 0 0 20px;
+}
+
+/* Social icons — 32×32 square */
+.social {
+  display: flex;
+  gap: 8px;
+}
+
+.socialLink {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border: 1px solid rgba(245, 240, 232, 0.15);
+  color: rgba(245, 240, 232, 0.6);
+  text-decoration: none;
+  transition: border-color .2s ease, color .2s ease;
+}
+
+.socialLink:hover {
+  border-color: var(--gold);
+  color: var(--gold);
+}
+
+/* Columns */
+.col {}
+
+.colTitle {
+  font-family: var(--font-body);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin: 0 0 16px;
+}
+
+.colLinks {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.colLinks a {
+  font-size: 13px;
+  color: rgba(245, 240, 232, 0.6);
+  text-decoration: none;
+  transition: color .15s ease;
+}
+
+.colLinks a:hover {
+  color: var(--cream);
+}
+
+/* Bottom bar */
+.bottom {
+  border-top: 1px solid rgba(245, 240, 232, 0.08);
+  padding-block: 24px;
+}
+
+.bottomInner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.bottom p {
+  font-size: 12px;
+  color: rgba(245, 240, 232, 0.35);
+  margin: 0;
+}
+
+.disclaimer {
+  text-align: right;
+  max-width: 360px;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .top {
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    padding-block: 52px;
+  }
+
+  .brand {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 640px) {
+  .top {
+    grid-template-columns: 1fr 1fr;
+    padding-block: 40px;
+    gap: 32px;
+  }
+
+  .bottomInner {
+    flex-direction: column;
+    text-align: center;
+    gap: 8px;
+  }
+
+  .disclaimer {
+    text-align: center;
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 400px) {
+  .top { grid-template-columns: 1fr; }
+}
