@@ -1,36 +1,108 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# JusInforma
 
-## Getting Started
+O JusInforma é um portal jurídico demonstrativo que combina apresentação
+institucional, conteúdo informativo e uma área administrativa para gerenciamento
+de artigos.
 
-First, run the development server:
+> Projeto de portfólio e demonstração. Todos os nomes, registros, endereços,
+> métricas, contatos, textos e demais dados apresentados na interface são
+> fictícios e não representam pessoas, clientes ou organizações reais.
+
+## Visão geral
+
+A experiência pública foi construída como uma página institucional responsiva,
+com linguagem visual editorial e navegação direta entre áreas de atuação,
+equipe, artigos e contato. O projeto também inclui um painel administrativo
+separado para manutenção do conteúdo jurídico de demonstração.
+
+## Funcionalidades
+
+- Página institucional responsiva com navegação por seções.
+- Apresentação de áreas de atuação e equipe fictícia.
+- Listagem de artigos com filtros por categoria.
+- Formulário demonstrativo de contato.
+- Integração visual com WhatsApp por variável de ambiente.
+- Painel administrativo protegido por senha.
+- Criação, edição, publicação e exclusão de artigos.
+- Dados de artigos armazenados localmente em JSON.
+- Página 404, metadados, sitemap e regras de indexação.
+- Animações de entrada baseadas na visibilidade das seções.
+
+## Stack
+
+- Next.js 14 com App Router
+- React 18
+- TypeScript 5
+- CSS Modules e CSS Custom Properties
+- ESLint
+- JSON local como fonte de dados demonstrativa
+
+O projeto possui dependências do Supabase instaladas para uma possível evolução
+da camada de dados, mas a versão atual utiliza somente o arquivo local
+`data/articles.json`.
+
+## Estrutura principal
+
+```text
+app/
+  (site)/              interface pública
+  admin/               painel de artigos
+  api/contact/         endpoint demonstrativo de contato
+components/
+  admin/               componentes do painel
+  home/                seções da página pública
+  layout/              navegação, rodapé e WhatsApp
+data/
+  articles.json        conteúdo jurídico fictício
+lib/
+  articles.ts          acesso e operações sobre os artigos
+styles/
+  globals.css          tokens e estilos globais
+middleware.ts          proteção das rotas administrativas
+```
+
+## Como executar
+
+Instale as dependências:
+
+```bash
+npm ci
+```
+
+Crie um arquivo `.env.local` na raiz do projeto:
+
+```dotenv
+NEXT_PUBLIC_WHATSAPP_NUMBER=<numero-de-demonstracao>
+NEXT_PUBLIC_SITE_URL=http://localhost:3000
+ADMIN_PASSWORD=<senha-local>
+ADMIN_SESSION_SECRET=<segredo-local>
+```
+
+As variáveis devem ser configuradas apenas no ambiente local ou na plataforma
+de hospedagem. Arquivos `.env` e suas variações não são versionados.
+
+Inicie o ambiente de desenvolvimento:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Depois, acesse:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- Site público: `http://localhost:3000`
+- Área administrativa: `http://localhost:3000/admin/login`
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Limitações da versão demonstrativa
 
-## Learn More
+- O endpoint de contato valida a requisição e simula sucesso, mas não envia
+  e-mail nem persiste mensagens.
+- O painel grava diretamente em um arquivo JSON local. Essa abordagem é
+  destinada à demonstração e não deve ser usada como persistência em produção.
+- As áreas reservadas para fotografias e imagens de artigos utilizam
+  placeholders.
+- Os cards de artigos não possuem uma página pública de leitura completa.
 
-To learn more about Next.js, take a look at the following resources:
+## Aviso
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+O conteúdo jurídico integra apenas a demonstração visual e funcional do projeto.
+Ele não constitui orientação, consultoria ou parecer jurídico.
