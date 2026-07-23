@@ -1,0 +1,58 @@
+[
+  {
+    "id": "f47ac10b-58cc-4372-a567-0e02b2c3d479",
+    "cat": "Família",
+    "title": "Guarda compartilhada: o que mudou com a Lei 13.058/2014",
+    "slug": "guarda-compartilhada-lei-13058-2014",
+    "excerpt": "Entenda como a lei alterou os critérios para guarda compartilhada no Brasil e quais os direitos e deveres de cada genitor após a separação.",
+    "content": "A Lei 13.058/2014 estabeleceu que a guarda compartilhada deve ser aplicada como regra quando ambos os pais estiverem aptos a exercer o poder familiar, ainda que não haja acordo entre eles.\n\nAntes dessa lei, a guarda compartilhada era uma exceção e dependia do consenso dos pais. Com a mudança, o juiz pode determinar a guarda compartilhada mesmo contra a vontade de um dos genitores, desde que isso seja do melhor interesse da criança.\n\n## O que muda na prática\n\nA guarda compartilhada não significa necessariamente que a criança ficará metade do tempo com cada genitor. O que é compartilhado são as responsabilidades e decisões sobre a vida do filho — educação, saúde, lazer, viagens.\n\nA residência principal ainda pode ser fixada com apenas um dos pais, o que é chamado de guarda compartilhada com residência predominante.\n\n## Quando a guarda compartilhada pode ser afastada\n\nO juiz pode afastar a guarda compartilhada quando um dos genitores declarar que não deseja a guarda, ou quando um dos pais for considerado inapto (por exemplo, em casos de violência doméstica ou dependência química).",
+    "published_at": "2025-05-12",
+    "read_time": 5,
+    "thumb": "/images/articles/guarda.jpg",
+    "published": true,
+    "created_at": "2025-05-12T10:00:00Z",
+    "updated_at": "2025-05-12T10:00:00Z"
+  },
+  {
+    "id": "a0eebc99-9c0b-4ef8-bb6d-6bb9bd380a11",
+    "cat": "Trabalhista",
+    "title": "Assédio moral no trabalho: como identificar e o que fazer",
+    "slug": "assedio-moral-no-trabalho-como-identificar",
+    "excerpt": "Conheça as formas mais comuns de assédio moral, seus impactos na saúde do trabalhador e os passos para buscar reparação judicial.",
+    "content": "O assédio moral no ambiente de trabalho é caracterizado pela exposição do trabalhador a situações humilhantes, constrangedoras e vexatórias de forma repetida e prolongada.\n\n## Principais formas de assédio moral\n\n- Sobrecarga excessiva de tarefas com prazos impossíveis\n- Isolamento e exclusão das atividades do grupo\n- Críticas constantes e injustificadas em público\n- Ameaças de demissão recorrentes\n- Atribuição de tarefas incompatíveis com a função\n- Ignorar ou desautorizar o empregado perante colegas\n\n## Impactos na saúde\n\nO assédio moral pode gerar síndrome de burnout, depressão, ansiedade e até afastamento por incapacidade. Esses danos podem ser reconhecidos judicialmente como dano moral e emocional.\n\n## O que fazer\n\n1. Documente tudo: e-mails, mensagens, testemunhas\n2. Registre boletim de ocorrência se necessário\n3. Solicite atestado médico se houver impacto na saúde\n4. Procure um advogado trabalhista\n5. Ajuíze reclamação trabalhista por danos morais",
+    "published_at": "2025-04-28",
+    "read_time": 7,
+    "thumb": "/images/articles/assedio.jpg",
+    "published": true,
+    "created_at": "2025-04-28T09:00:00Z",
+    "updated_at": "2025-04-28T09:00:00Z"
+  },
+  {
+    "id": "6ba7b810-9dad-11d1-80b4-00c04fd430c8",
+    "cat": "Civil",
+    "title": "Rescisão de contrato por inadimplemento: direitos e deveres",
+    "slug": "rescisao-contrato-inadimplemento-direitos-deveres",
+    "excerpt": "Quando uma das partes descumpre o contrato, a outra tem direito à rescisão e reparação de danos. Entenda como funciona esse processo.",
+    "content": "O inadimplemento contratual ocorre quando uma das partes deixa de cumprir as obrigações previstas no contrato, seja por não executar a prestação devida, seja por executá-la de forma defeituosa ou fora do prazo.\n\n## Tipos de inadimplemento\n\n**Inadimplemento absoluto:** quando a obrigação não foi cumprida e não há mais interesse nem possibilidade de cumprimento.\n\n**Inadimplemento relativo (mora):** quando a obrigação ainda pode ser cumprida, mas foi realizada fora do prazo ou de forma imperfeita.\n\n## Direitos do credor\n\nDiante do inadimplemento, o credor pode:\n\n1. Exigir o cumprimento forçado da obrigação\n2. Aceitar a resolução do contrato com perdas e danos\n3. Exigir indenização por danos emergentes e lucros cessantes\n\n## Como proceder\n\nNotifique o devedor formalmente por escrito, concedendo prazo razoável para cura do inadimplemento. Se não houver resposta, ajuíze ação de resolução contratual cumulada com pedido de indenização.",
+    "published_at": "2025-04-14",
+    "read_time": 6,
+    "thumb": "/images/articles/contrato.jpg",
+    "published": true,
+    "created_at": "2025-04-14T08:00:00Z",
+    "updated_at": "2025-04-14T08:00:00Z"
+  },
+  {
+    "title": "Familia",
+    "slug": "familia",
+    "cat": "Família",
+    "excerpt": "Sobre artigos de familia",
+    "content": "Sderklkjhftgdrfs",
+    "thumb": "",
+    "published_at": "2026-05-15",
+    "read_time": 5,
+    "published": true,
+    "id": "9959765e-bdb2-45cf-a5f0-f11b0d91f200",
+    "created_at": "2026-05-15T09:55:13.971Z",
+    "updated_at": "2026-05-15T09:55:24.553Z"
+  }
+]
